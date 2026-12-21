@@ -20,7 +20,7 @@
     },
     "devDependencies": {
         "@vercel/ncc": "^0.45.0",
-        "prettier": "^3.10.1"
+        "prettier": "^3.10.3"
     },
     "dependencies": {
         "@actions/artifact": "^6.3.1",
